@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.saferoute.backend.SafeRouteApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.56 s -- in com.saferoute.backend.SafeRouteApplicationTests

@@ -1,9 +1,6 @@
-.vercel
+﻿.idea/
 node_modules/
 .env
-backend/.env
-backend/target/
-backend/.mvn/wrapper/maven-wrapper.jar
-*.class
-.DS_Store
-
+.venv/
+__pycache__/
+*.pyc
